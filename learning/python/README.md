@@ -20,3 +20,8 @@
 | Code Formatting | Makes code clean and readable |
 | Unit Testing | Checks small pieces of code automatically |
 | Code snippets | Reusable blocks of code |
+
+### Experiment 1: Ruff (linter + formatter)
+Wrote messy code on purpose. Ruff warned about unused imports (linting),
+"Format document" fixed spacing (formatting) and "Fix all auto-fixable
+problems" removed the unused imports.
