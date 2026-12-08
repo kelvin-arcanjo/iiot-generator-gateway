@@ -25,3 +25,24 @@
 Wrote messy code on purpose. Ruff warned about unused imports (linting),
 "Format document" fixed spacing (formatting) and "Fix all auto-fixable
 problems" removed the unused imports.
+
+### How Python runs my code
+
+```mermaid
+flowchart LR
+    A[Python code<br/>.py] --> B[CPython<br/>compiler]
+    B --> C[Bytecode<br/>.pyc]
+    C --> D[Python Virtual<br/>Machine]
+    D --> E[Runs on <br/>my computer]
+```
+
+| Implementation | Notes |
+|---|---|
+| CPython | The reference one, written in C. The one I installed |
+| Jython | Runs Python on the Java platform |
+| IronPython | Runs Python on .NET (C#) |
+| PyPy | Faster alternative |
+
+> [!NOTE]
+> Python is a language. CPython, Jython, IronPython and PyPy are different
+> programs that can run it.
