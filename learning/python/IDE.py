@@ -1,4 +1,5 @@
 # Linting & formatting Code
-x = 2 + 3
-y = x * 10
-print(y)
+x = 1
+y = 2
+unit_price = 3
+
