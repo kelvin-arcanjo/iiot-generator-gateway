@@ -47,3 +47,14 @@ flowchart LR
 > [!NOTE]
 > Python is a language. CPython, Jython, IronPython and PyPy are different
 > programs that can run it.
+
+_________________________________________________________________________________________________________________
+
+### Data in PYTHON
+
+| Variables | Value | Type |
+| --- | --- | --- |
+| name | "Kelvin Arcanjo" | string |
+| age | 21 | int |
+| height | 1.78 | float |
+| question | Yes | boolean |
