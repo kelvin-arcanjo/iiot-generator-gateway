@@ -46,7 +46,7 @@ flowchart LR
 | CPython | The reference one, written in C. The one I installed |
 
 > [!NOTE]
-> Python is a language. CPython, Jython, IronPython and PyPy are different
+> **Python** is a language. CPython, Jython, IronPython and PyPy are different
 > programs that can run it.
 
 _________________________________________________________________________________________________________________
