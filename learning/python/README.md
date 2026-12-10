@@ -15,9 +15,9 @@
 
 | Tool | What it does |
 |---|---|
-| Linting | Analyzes code for potencial errors |
-| Debbugging | Finding and fix errors |
-| AutCompletion | Hepls write code faster |
+| Linting | Analyzes code for potential errors |
+| Debugging | Finding and fix errors |
+| AutoCompletion | Helps write code faster |
 | Code Formatting | Makes code clean and readable |
 | Unit Testing | Checks small pieces of code automatically |
 | Code snippets | Reusable blocks of code |
