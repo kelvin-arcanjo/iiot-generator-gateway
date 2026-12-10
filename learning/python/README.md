@@ -59,3 +59,9 @@ ________________________________________________________________________________
 | age | 21 | int |
 | height | 1.78 | float |
 | question | Yes | boolean |
+
+_________________________________________________________________________________________________________________
+
+### Escape sequences
+A backslash `\` inside a string gives a special meaning to the next character:
+`\n` new line, `\t` tab, `\"` a quote, `\\` a real backslash.
