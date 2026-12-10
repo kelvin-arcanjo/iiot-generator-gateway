@@ -3,6 +3,7 @@
 ## Progress
 
 - [✔] Tools: Editor vs IDE
+- [✔] Variables
 
 ---
 
