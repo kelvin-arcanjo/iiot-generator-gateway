@@ -2,15 +2,15 @@
 
 ## Progress
 
-- [✔] Tools: Editor vs IDE
-- [✔] Variables
+- [x] Tools: Editor vs IDE
+- [x] Variables
 
 ---
 
 ## 1. Tools: Editor vs IDE
 
 > [!NOTE]
-> An **IDE** (Integrated Development Environment) puts many codding tools in one place.
+> An **IDE** (Integrated Development Environment) puts many coding tools in one place.
 > An **Editor** is lighter and mostly just edits text.
 
 | Tool | What it does |
