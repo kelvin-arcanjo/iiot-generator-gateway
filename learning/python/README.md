@@ -65,3 +65,16 @@ ________________________________________________________________________________
 ### Escape sequences
 A backslash `\` inside a string gives a special meaning to the next character:
 `\n` new line, `\t` tab, `\"` a quote, `\\` a real backslash.
+
+_________________________________________________________________________________________________________________
+
+### Strings Methods
+| Methods | What do? |
+| --- | --- |
+| upper() | Convert in uppercase |
+| lower() | Convert in lowercase |
+| title() | Convert only the initials letter in uppercase |
+| find() |  Looking for the correspondent index |
+| replace() |  Exchange one piece for another |
+
+
