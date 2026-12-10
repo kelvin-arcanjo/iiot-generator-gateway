@@ -9,7 +9,7 @@
 
 ## 1. Tools: Editor vs IDE
 
-> [NOTES]
+> [!NOTE]
 > An **IDE** (Integrated Development Environment) puts many codding tools in one place.
 > An **Editor** is lighter and mostly just edits text.
 
