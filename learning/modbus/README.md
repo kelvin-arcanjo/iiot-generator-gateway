@@ -18,3 +18,7 @@ sensors, drives and meters.
 | Modbus RTU | Serial (RS-485 / RS-232) | Devices in the field |
 | Modbus ASCII | Serial | Older systems |
 | Modbus TCP | Ethernet (TCP/IP) | Modern networks, **my simulator** |
+
+## ISO Model vs TCP/IP
+
+![ISO Model vs TCP/IP](images/isomodevstcpip.png)
