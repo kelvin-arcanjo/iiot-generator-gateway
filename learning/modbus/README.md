@@ -22,3 +22,10 @@ sensors, drives and meters.
 ## ISO Model vs TCP/IP
 
 ![ISO Model vs TCP/IP](images/isomodevstcpip.png)
+
+## Where Modbus fits
+
+**Modbus** is an Application-layer protocol. It defines what is asked and answered (read registers, write coils). How the bytes travel depends on the variant:
+
+**Modbus TCP**: runs over **TCP/IP** (normally port 502), on Ethernet.
+**Modbus RTU**: runs over a serial line **(RS-485/RS-232)**, at the Physical/Data Link level.
