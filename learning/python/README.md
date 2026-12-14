@@ -4,6 +4,8 @@
 
 - [x] Tools: Editor vs IDE
 - [x] Variables
+- [x] Numbers
+- [x] Type Conversion
 
 ---
 
@@ -77,4 +79,15 @@ ________________________________________________________________________________
 | find() |  Looking for the correspondent index |
 | replace() |  Exchange one piece for another |
 
+## Type Conversions
+
+**Int**
+**str**
+**bool**
+**float**
+
+>[!NOTE]
+> We can't convert **string** to **integer** directly...
+> Instead we have to convert to **float** before
+> **int(float(x))**
 
