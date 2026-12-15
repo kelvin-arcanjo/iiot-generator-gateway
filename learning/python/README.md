@@ -6,6 +6,7 @@
 - [x] Variables
 - [x] Numbers
 - [x] Type Conversion
+- [x] Conditions statements
 
 ---
 
@@ -90,4 +91,11 @@ ________________________________________________________________________________
 > We can't convert **string** to **integer** directly...
 > Instead we have to convert to **float** before
 > **int(float(x))**
+
+## Conditions statements
+
+**if**
+**elif**
+**else**
+
 
