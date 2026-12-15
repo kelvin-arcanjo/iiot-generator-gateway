@@ -29,3 +29,4 @@ sensors, drives and meters.
 
 **Modbus TCP**: runs over **TCP/IP** (normally port 502), on Ethernet.
 **Modbus RTU**: runs over a serial line **(RS-485/RS-232)**, at the Physical/Data Link level.
+
