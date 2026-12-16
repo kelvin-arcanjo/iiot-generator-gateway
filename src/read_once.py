@@ -49,3 +49,23 @@ elif raw_status == 2:
 
 else:
     print("STATUS: UNKNOWN")
+
+
+# Alarms
+
+alarm_active = False
+
+if fuel_level < 20:
+    print(f"ALARM: LOW FUEL ({fuel_level:.1f} %)")
+    alarm_active = True
+
+if coolant_temp > 95:
+    print(f"ALARM: HIGH TEMP ({coolant_temp:.1f} °C)")
+    alarm_active = True
+
+if oil_pressure < 1.5:
+    print(f"ALARM: LOW OIL PRESSURE ({oil_pressure:.2f} bar)")
+    alarm_active = True
+
+if not alarm_active:
+    print("Alarms: none")
