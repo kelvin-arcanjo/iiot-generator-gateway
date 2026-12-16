@@ -1,9 +1,51 @@
 from pymodbus.client import ModbusTcpClient
 
+# Create a Modbus TCP client and connect to the server...
+
 client = ModbusTcpClient("127.0.0.1", port=5020)
 client.connect()
-response = client .read_holding_registers(0, count=12, device_id=1)
+response = client.read_holding_registers(0, count=12, device_id=1)
 client.close()
 
 registers = response.registers
 print("Raw register values:", registers)
+
+# Positions on the list...
+
+raw_status = registers[0]
+raw_voltage = registers[1]
+raw_current = registers[2]
+raw_frequency = registers[3]
+raw_power = registers[4]
+raw_speed = registers[5]
+raw_coolant_temp = registers[6]
+raw_oil_pressure = registers[7]
+raw_fuel_level = registers[8]
+raw_hours_high = registers[9]
+raw_hours_low = registers[10]
+
+# Convert to engineering values
+
+voltage = raw_voltage / 10
+current = raw_current / 10
+frequency = raw_frequency / 100
+power = raw_power / 10
+speed = raw_speed
+coolant_temp = raw_coolant_temp / 10
+oil_pressure = raw_oil_pressure / 100
+fuel_level = raw_fuel_level / 10
+operating_time = (raw_hours_high * 65536 + raw_hours_low) / 10
+
+# Status...
+
+if raw_status == 0:
+    print("STATUS: STOPPED")
+
+elif raw_status == 1:
+    print("STATUS: RUNNING")
+
+elif raw_status == 2:
+    print("STATUS: FAULT")
+
+else:
+    print("STATUS: UNKNOWN")
