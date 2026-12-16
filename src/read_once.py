@@ -69,3 +69,12 @@ if oil_pressure < 1.5:
 
 if not alarm_active:
     print("Alarms: none")
+
+
+# Report
+
+print("Generator snapshot")
+print("-" * 20)
+
+print("Raw register values:", registers)
+
