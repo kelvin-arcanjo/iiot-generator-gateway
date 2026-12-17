@@ -7,6 +7,7 @@
 - [x] Numbers
 - [x] Type Conversion
 - [x] Conditions statements
+- [x] Logical Operators
 
 ---
 
@@ -97,5 +98,11 @@ ________________________________________________________________________________
 **if**
 **elif**
 **else**
+
+## Conditions statements
+
+**and**
+**or**
+**not**
 
 
