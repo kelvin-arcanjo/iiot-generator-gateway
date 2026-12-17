@@ -85,3 +85,9 @@ if oil_pressure < 1.5:
 
 if not alarm_active:
     print("Alarms: none")
+
+
+# CHECK
+
+if (raw_status == 1 and not alarm_active):
+    print("Overall: OK")
