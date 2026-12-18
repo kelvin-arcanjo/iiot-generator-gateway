@@ -93,4 +93,4 @@ if (raw_status == 1 and not alarm_active):
     print("Overall: OK")
 
 else:
-    print("CHECK")
+    print("C")
