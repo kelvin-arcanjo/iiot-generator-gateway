@@ -11,4 +11,11 @@
 
 -Wrote `scr/read.once.py`: Control about threshold alarms
 -Learned: make system read, convert and interpret (status + alarms)
+
+## 2026-12-18
+
+- Added the missing `else` so the overall check prints `CHECK`.
+- Tested with `--scenario overheat`: status became FAULT, my alarm `HIGH TEMP` triggered and `Overall: CHECK` appeared.
+- The last register (11) showed `2`, which is the device's own high-temperature alarm bit. Next I want to decode it and compare it with my own alarms.
+- Next: read several times with a `for` loop and `time.sleep`, then decode the alarm bits with `&`.
  
