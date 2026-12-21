@@ -12,11 +12,11 @@ readings = 5
 try:
     for number in range(readings):
         print(f"Reading {number + 1} of 5")
-        print("Generator snapshot")
+        print("Generator snapshot") 
         print("-" * 18)
 
         response = client.read_holding_registers(0, count=12, device_id=1)
-        if response.isError():
+        if response.isError(): # isError is a Pymodbus response method
             print(f"Modbus read error: {response}")
             if number < readings - 1:
                 time.sleep(1)
@@ -49,7 +49,7 @@ try:
         coolant_temp = raw_coolant_temp / 10
         oil_pressure = raw_oil_pressure / 100
         fuel_level = raw_fuel_level / 10
-        operating_time = (raw_hours_high * 65536 + raw_hours_low) / 10
+        operating_time = (raw_hours_high * 65536 + raw_hours_low) / 10  # 65536 is a size of a Modbus register
 
         # Status...
 
