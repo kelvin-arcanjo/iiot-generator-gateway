@@ -7,8 +7,10 @@ from pymodbus.client import ModbusTcpClient
 client = ModbusTcpClient("127.0.0.1", port=5020)
 client.connect()
 
+readings = 5
+
 try:
-    for number in range(5):
+    for number in range(readings):
         print(f"Reading {number + 1} of 5")
         print("Generator snapshot")
         print("-" * 18)
@@ -16,7 +18,7 @@ try:
         response = client.read_holding_registers(0, count=12, device_id=1)
         if response.isError():
             print(f"Modbus read error: {response}")
-            if number < 4:
+            if number < readings - 1:
                 time.sleep(1)
             continue
 
@@ -76,13 +78,12 @@ try:
         print(f"Fuel Level: {fuel_level:.1f} %")
         print(f"Operating Time: {operating_time:.1f} h")
 
-
         # Alarms
 
         alarm_active = False
 
         if fuel_level < 20:
-            print(f"ALARM: LOW FUEL {fuel_level:.1f} %)")
+            print(f"ALARM: LOW FUEL {fuel_level:.1f} %")
             alarm_active = True
 
         if coolant_temp > 95:
@@ -99,15 +100,16 @@ try:
 
         # CHECK
 
-        if (raw_status == 1 and not alarm_active):
+        if raw_status == 1 and not alarm_active:
             print("Overall: OK")
 
         else:
-            print("CHECK")
+            print("Overall: CHECK")
 
         if number < 4:
             time.sleep(1)
 
 finally:
     client.close()
+    print("Call ended.")
 
