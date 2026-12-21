@@ -109,6 +109,11 @@ ________________________________________________________________________________
 
 >For Loop ... execute a block of code a fixed number of times. > Can iterate over a range, string, sequence, etc.
 
+## Flow control in loops (`break` vs `continue`)
 
+| Password | Action |
+| :--- | :--- |
+| **`break`** | **STOP** the loop immediately |
+| **`continue`** | **SKIP** but it continues in the following items |
 
 
