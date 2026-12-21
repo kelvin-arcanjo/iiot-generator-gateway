@@ -2,12 +2,14 @@ import time
 
 from pymodbus.client import ModbusTcpClient
 
+readings = 5
+
 # Create a Modbus TCP client and connect to the server...
 
 client = ModbusTcpClient("127.0.0.1", port=5020)
-client.connect()
 
-readings = 5
+if not client.connect():
+    raise SystemExit("Cannot connect to 127.0.0.1:5020. Is the simulator running?")
 
 try:
     for number in range(readings):
