@@ -105,4 +105,10 @@ ________________________________________________________________________________
 **or**
 **not**
 
+## Loops
+
+>For Loop ... execute a block of code a fixed number of times. > Can iterate over a range, string, sequence, etc.
+
+
+
 
