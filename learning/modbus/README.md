@@ -33,5 +33,6 @@ sensors, drives and meters.
 ## Error handling in `pymodbus` (`response.isError()` vs `try/except`)
 
 `isError()` is a **Pymodbus** response method... Returns `True` when the device has responded with a **Modbus protocol error**.
+`try/except` catches exceptions such as a failed connection.
 
 
