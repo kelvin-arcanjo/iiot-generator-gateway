@@ -51,7 +51,7 @@ try:
         coolant_temp = raw_coolant_temp / 10
         oil_pressure = raw_oil_pressure / 100
         fuel_level = raw_fuel_level / 10
-        operating_time = (raw_hours_high * 65536 + raw_hours_low) / 10  # 65536 is a size of a Modbus register
+        operating_time = (raw_hours_high * 65536 + raw_hours_low) / 10  # 65536 = 2**16, the number of values a 16-bit register can hold
 
         # Status...
 
