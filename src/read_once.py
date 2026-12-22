@@ -13,7 +13,7 @@ if not client.connect():
 
 try:
     for number in range(readings):
-        print(f"Reading {number + 1} of 5")
+        print(f"Reading {number + 1} of {readings}")
         print("Generator snapshot") 
         print("-" * 18)
 
